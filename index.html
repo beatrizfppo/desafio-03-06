@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Antes e Depois</title>
+</head>
+<body>
+  <h1>Antes e depois</h1>
+  <button id="botao">Antecessor e Sucessor</button>
+
+   <script>
+    botao.addEventListener("click", btn)
+
+    function btn(){
+    let x = prompt("Digite um número inteiro qualquer:");
+    let antecessor = parseInt(x) - 1;
+    let sucessor = parseInt(x) + 1;
+    alert("Antes de " + x + ", temos o número " + antecessor + "\nDepois de " + x + ", temos o número " + sucessor)
+    }
+   </script>
+</body>
+</html>
